@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<!-- saved from url=(0042)https://careerclassesindore.com/about.html -->
+<html class="js sizes websockets customelements history postmessage webworkers picture pointerevents webanimations webgl srcset flexbox cssanimations csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth csscolumns-breakbefore csscolumns-breakafter csscolumns-breakinside" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>About Us</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0">
+
+    <!-- favicon
+		============================================ -->
+    <link rel="shortcut icon" type="image/x-icon" href="https://careerclassesindore.com/img/favicon.png">
+
+    <!-- Bootstrap CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/bootstrap.min.css">
+
+
+
+    <!-- Fontawsome CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/font-awesome.min.css">
+
+    <!-- Metarial Iconic Font CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/material-design-iconic-font.min.css">
+
+    <!-- Plugin CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/plugin.css">
+
+    <!-- Style CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/style.css">
+
+    <!-- Responsive CSS
+		============================================ -->
+    <link rel="stylesheet" href="./32134_files/responsive.css">
+
+    <script src="./32134_files/popper.min.js.download"></script>
+
+
+    <script src="./32134_files/jquery-3.6.0.min.js.download"></script>
+
+    <script src="./32134_files/slick.min.js.download"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+    
+    console.log("lazy working");
+    
+         
+    
+          lazyImages.forEach((img, index) => {
+            setTimeout(() => {
+              img.src = img.src;
+    
+              img.addEventListener('load', function () {
+                img.classList.add('lazy-loaded');
+                
+              });
+            }, index * 10);
+          });
+        });
+      </script>
+   
+    <!-- footer contact validation -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.getElementById("footer-form");
+            const inputs = form.querySelectorAll(".textInput");
+
+            inputs.forEach(input => {
+                input.addEventListener("blur", validateField);
+                input.addEventListener("input", validateField);
+            });
+
+            form.addEventListener("submit", function (event) {
+                let valid = true;
+                inputs.forEach(input => {
+                    if (!validateField({ target: input })) {
+                        valid = false;
+                    }
+                });
+                if (!valid) {
+                    event.preventDefault();
+                }
+            });
+
+            function validateField(event) {
+                const field = event.target;
+                const errorLabel = document.getElementById(`${field.name}-error`);
+
+                field.classList.add("touched");
+                field.classList.add("dirty");
+
+                if (!field.validity.valid) {
+                    field.classList.add("invalid");
+                    errorLabel.textContent = getErrorMessage(field);
+                    errorLabel.style.display = "block";
+                    return false;
+                } else {
+                    field.classList.remove("invalid");
+                    errorLabel.style.display = "none";
+                    return true;
+                }
+            }
+
+            function getErrorMessage(field) {
+                if (field.validity.valueMissing) {
+                    return "This field is required.";
+                }
+                if (field.validity.tooShort) {
+                    return `Please lengthen this text to ${field.minLength} characters or more.`;
+                }
+                if (field.validity.typeMismatch) {
+                    return `Please enter a valid ${field.type}.`;
+                }
+                return "Invalid input.";
+            }
+
+        });
+
+    </script>
+
+
+
+
+   <!-- Product Slider -->
+<script>
+    $(document).ready(function () {
+      // Initialize slick slider
+      $('.product-slider').slick({
+        slidesToShow: 4, 
+        slidesToScroll: 1, 
+        autoplay: true, 
+        autoplaySpeed: 2000, 
+        dots: false, 
+        prevArrow: '<button type="button" class="slick-prev"><span><</span></button>',
+        nextArrow: '<button type="button" class="slick-next"><span>></span></button>',
+        responsive: [
+          {
+            breakpoint: 1600,
+            settings: { slidesToShow: 4 }
+          },
+          {
+            breakpoint: 992,
+            settings: { slidesToShow: 3 }
+          },
+          {
+            breakpoint: 768,
+            settings: { slidesToShow: 1 }
+          }
+        ]
+      });
+  
+      // Lazy load images in slider
+      const lazyImages = document.querySelectorAll('.product-slider img[loading="lazy"]');
+      lazyImages.forEach((img, index) => {
+        setTimeout(() => {
+          img.src = img.src; // Load real image from data-src
+          img.addEventListener('load', function () {
+            img.classList.add('lazy-loaded'); // Add class when loaded
+          });
+        }, index * 10);
+      });
+    });
+  </script>
+
+  
+    <!-- teacher Slider -->
+  <script>
+    $(document).ready(function () {
+      // Initialize slick slider
+      $('.teacher-slider').slick({
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 2000,
+        prevArrow: '<button type="button" class="slick-prev"><span><</span></button>',
+        nextArrow: '<button type="button" class="slick-next"><span>></span></button>',
+        responsive: [
+          {
+            breakpoint: 1600,
+            settings: { slidesToShow: 4 }
+          },
+          {
+            breakpoint: 992,
+            settings: { slidesToShow: 2 }
+          },
+          {
+            breakpoint: 768,
+            settings: { slidesToShow: 1 }
+          }
+        ]
+      });
+  
+      // Lazy load images in slider
+      const lazyImages = document.querySelectorAll('.teacher-slider img[loading="lazy"]');
+      lazyImages.forEach((img, index) => {
+        setTimeout(() => {
+          img.src = img.src;
+          img.addEventListener('load', function () {
+            img.classList.add('lazy-loaded');
+          });
+        }, index * 10);
+      });
+    });
+  </script>
+
+    <!-- start career Validdation script -->
+    <script src="./32134_files/jquery.min.js.download"></script>
+    <script src="./32134_files/popper.min(1).js.download"></script>
+    <script src="./32134_files/bootstrap.min.js.download"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const requiredInputs = document.querySelectorAll('input[required], select[required]');
+            requiredInputs.forEach(input => {
+                input.addEventListener('blur', function () {
+                    if (input.value.trim() === '') {
+                        input.classList.add('is-invalid');
+                    } else {
+                        input.classList.remove('is-invalid');
+                    }
+                });
+    
+                input.addEventListener('input', function () {
+                    if (input.value.trim() !== '') {
+                        input.classList.remove('is-invalid');
+                    }
+                });
+            });
+    
+            const form = document.getElementById('modal-form');
+            form.addEventListener('submit', function (event) {
+                let isValid = true;
+                requiredInputs.forEach(input => {
+                    if (input.value.trim() === '') {
+                        input.classList.add('is-invalid');
+                        isValid = false;
+                    }
+                });
+    
+                const emailInput = document.getElementById('email');
+                if (!validateEmail(emailInput.value)) {
+                    emailInput.classList.add('is-invalid');
+                    isValid = false;
+                }
+    
+                if (!isValid) {
+                    event.preventDefault();
+                } else {
+                    disableButton(form.querySelector('button[type=submit]'));
+                }
+            });
+    
+            const phoneInput = document.getElementById('phone');
+            phoneInput.addEventListener('keydown', function (event) {
+                // Allow control keys like Backspace, Delete, Arrow keys, etc.
+                if (!isControlKey(event)) {
+                    // Prevent input if it's not a number or if the length exceeds 10 digits
+                    if (!isNumeric(event.key) || phoneInput.value.length >= 10) {
+                        event.preventDefault();
+                    }
+                }
+            });
+    
+            function isNumeric(char) {
+                return /^\d+$/.test(char);
+            }
+    
+            function isControlKey(event) {
+                return event.key === 'Backspace' || event.key === 'Delete' || event.key === 'ArrowLeft' || event.key === 'ArrowRight' || event.key === 'ArrowUp' || event.key === 'ArrowDown' || event.key === 'Tab';
+            }
+    
+            function validateEmail(email) {
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailPattern.test(email);
+            }
+    
+            function disableButton(button) {
+                button.disabled = true;
+                // Optional: Change the button text to indicate it's been clicked
+                console.log("Change the button text to indicate it's been clicked");
+                button.innerHTML = "<span>Sending...</span>";
+            }
+        });
+    </script>
+
+
+
+</head>
+
+<body cz-shortcut-listen="true">
+
+
+    <!--Loading Area Start-->
+    <div class="loading" style="display: none;">
+        <div class="text-center middle">
+            <div class="lds-ellipsis">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </div>
+    <!--Loading Area End-->
+    <!--Main Wrapper Start-->
+    <div class="as-mainwrapper">
+        <!--Bg White Start-->
+        <div class="bg-white">
+            <!--Header Area Start-->
+            <header>
+
+                <div class="header-logo-menu sticker">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 col-12">
+                                <div class="logo">
+                                    <a href="https://careerclassesindore.com/index.html"><img src="./32134_files/CC_Logo_Blue.png" alt="EDUCAT"></a>
+                                </div>
+                            </div>
+                            <div class="col-lg-9 col-12">
+                                <div class="mainmenu-area pull-right">
+                                    <div class="mainmenu d-none d-lg-block">
+                                        <nav>
+                                            <ul id="nav">
+                                                <li><a href="https://careerclassesindore.com/index.html">Home</a>
+
+                                                </li>
+                                                <li class="active" style="cursor: pointer;"><a>About Us</a>
+                                                    <ul class="sub-menu">
+                                                        <li class="current"><a href="https://careerclassesindore.com/about.html">About Academy</a></li>
+                                                        <li><a href="https://careerclassesindore.com/Vision-mission.html">Vision &amp; Mission</a></li>
+                                                        <li><a href="https://careerclassesindore.com/core-values.html">Core Values</a></li>
+                                                        <li><a href="https://careerclassesindore.com/directors.html">Director's message</a></li>
+
+
+                                                    </ul>
+                                                </li>
+                                                <li style="cursor: pointer;"><a>Courses</a>
+                                                    <ul class="sub-menu">
+                                                        <li><a href="https://careerclassesindore.com/CA.html">CA</a></li>
+                                                        <li><a href="https://careerclassesindore.com/cs.html">CS</a></li>
+                                                        <li><a href="https://careerclassesindore.com/clat.html">CLAT</a></li>
+                                                        <li><a href="https://careerclassesindore.com/IPMAT.html">IPMAT</a></li>
+                                                        <li><a href="https://careerclassesindore.com/cuet.html">CUET</a></li>
+                                                        <li><a href="https://careerclassesindore.com/XI.html">XI Commerce</a></li>
+                                                        <li><a href="https://careerclassesindore.com/XII.html">XII Commerce</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li><a href="https://careerclassesindore.com/results.html">Results</a></li>
+                                                <li><a href="https://careerclassesindore.com/career.html">Career</a></li>
+                                                <li><a href="https://careerclassesindore.com/gallery.html">Gallery</a>
+
+                                                </li>
+
+
+
+                                                
+
+                                                 <li><a href="https://careerclassesindore.com/contact.html">Contact</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mobile Menu Area start -->
+                <div class="mobile-menu-area">
+                    <div class="container clearfix">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 col-sm-12">
+                                <div class="mobile-menu">
+                                    <nav id="dropdown" style="display: block;">
+                                        <ul>
+                                            <li class="current"><a href="https://careerclassesindore.com/index.html">Home</a>
+
+                                            </li>
+                                            <li style="cursor: pointer;"><a>About Us</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="https://careerclassesindore.com/about.html">About Academy</a></li>
+                                                    <li><a href="https://careerclassesindore.com/Vision-mission.html">Vision &amp; Mission</a></li>
+                                                    <li><a href="https://careerclassesindore.com/core-values.html">Core Values</a></li>
+                                                    <li><a href="https://careerclassesindore.com/directors.html">Director's message</a></li>
+
+
+                                                </ul>
+                                            </li>
+                                            <li style="cursor: pointer;"><a>Courses</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="https://careerclassesindore.com/CA.html">CA</a></li>
+                                                    <li><a href="https://careerclassesindore.com/cs.html">CS</a></li>
+                                                    <li><a href="https://careerclassesindore.com/clat.html">CLAT</a></li>
+                                                    <li><a href="https://careerclassesindore.com/IPMAT.html">IPMAT</a></li>
+                                                    <li><a href="https://careerclassesindore.com/cuet.html">CUET</a></li>
+                                                    <li><a href="https://careerclassesindore.com/XI.html">XI Commerce</a></li>
+                                                    <li><a href="https://careerclassesindore.com/XII.html">XII Commerce</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="https://careerclassesindore.com/results.html">Results</a></li>
+                                            <li><a href="https://careerclassesindore.com/career.html">Career</a></li>
+                                            <li><a href="https://careerclassesindore.com/gallery.html">Gallery</a>
+
+                                            </li>
+
+
+
+                                            
+
+                                             <li><a href="https://careerclassesindore.com/contact.html">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mobile Menu Area end -->
+            </header>
+            <!--End of Header Area-->
+            <!--Breadcrumb Banner Area Start-->
+            <div class="breadcrumb-banner-area-about" style="background-image: url(img/banner/ABOUT.jpg);">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="breadcrumb-text">
+
+                                <div class="breadcrumb-bar">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End of Breadcrumb Banner Area-->
+            <!--About Area Start-->
+            <div class="about-area  ">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="about-container">
+                                <h3><span class="orange-color">About</span> <span class="orange-color">Us</span> </h3>
+                                <p>Established in 1994, <span style="font-family:&#39;Renfrew&#39;;">CAREER CLASSES</span> aimed
+                                    to address the need for comprehensive
+                                    coaching in Chartered Accountancy (CA), Company Secretary (CS), and CLAT courses in
+                                    Central India. Proudly serving approximately 3000 students annually, we've educated
+                                    over 200,000 individuals to date, producing 8902 CA and CS professionals with 886
+                                    All India Ranks. Additionally, in the past three years, we've facilitated 324
+                                    selections in NLUs/NLIUs through CLAT exams and secured 300+ calls from IIMs and
+                                    other management colleges for integrated MBA programs after 12th grade.</p>
+                                <a class="button-default" href="https://careerclassesindore.com/contact.html">Contact Us</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <!--About Image Area Start-->
+                            <div class="about-image-area img-full">
+                                <img loading="lazy" src="./32134_files/All Courses Combine poster2.jpg" alt="" class="lazy-loaded">
+                            </div>
+                            <!--About Image Area End-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End of About Area-->
+
+
+
+
+            <!--Teachers Area Start-->
+            <div class="teachers-area section-padding  ">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="section-title-wrapper">
+                                <div class="section-title">
+                                    <h3>OUR TEACHERS</h3>
+                                    <p>Guiding minds, shaping futures</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row teacher-slider slick-initialized slick-slider"><button type="button" class="slick-prev slick-arrow" style="" fdprocessedid="619tfk"><span>&lt;</span></button>
+                        
+                        <!-- hemant agrawal -->
+                        
+                        <!-- saras Goyal -->
+                        
+
+                        <!-- Lakashya Soni -->
+                        
+                        <!-- Nistha Agrawal -->
+                        
+                        <!-- Nia Makhija -->
+                        
+                        <!-- Disha Thakur -->
+                        
+                        <!-- CA Abhishek Goyal -->
+                        
+                        <!-- Abhishek Tiwari -->
+                        
+
+
+
+
+                    <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 7216px; transform: translate3d(-1640px, 0px, 0px);"><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="-4" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Nia Makhija.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Nia Makhija</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, LLB, LLM
+
+                                    </a>
+                                    <a class="email" tabindex="-1">Wizard of Economics <br>Economics Mata </a> <br>
+                                    <span class="properties">7 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="-3" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Disha Thakur.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Prof. Disha Thakur</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, MBA,<br>
+                                    </a>
+                                    <a class="email" tabindex="-1">Company Secretary </a><br><br>
+                                    <span class="properties">5 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="-2" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Goyal.png" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">CA Abhishek Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">B.Com, M.Com, B.Ed, <br>Chartered Accountant
+
+                                        </a><a class="email" tabindex="-1"> Accounting Encyclopedia</a>
+                                    
+                                    <!-- <a   class="email">(Economics Mata) </a>  -->
+                                    <br>
+                                    <span class="properties">16 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="-1" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Tiwari.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Abhishek Tiwari</a></h4>
+                                    <a class="phone" tabindex="-1">B.Sc, M.Sc.(Statistics)</a>
+                                    <a class="email" tabindex="-1">Juggler of Maths Tricks
+                                    </a><br><br>
+                                    <span class="properties">8 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide" style="width: 328px;" data-slick-index="0" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Deepak Goyal Sir.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Deepak Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">Founder Director </a>
+                                    <a class="email" tabindex="-1"> A Prominent Entrepreneur &amp;
+                                        <br>Career
+                                        Counsellor</a>
+                                    <br>
+
+
+                                    <span class="properties">30 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-current slick-active" style="width: 328px;" data-slick-index="1" aria-hidden="false" tabindex="0">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="0"><img loading="lazy" src="./32134_files/Hemant Agrwal.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="0"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="0"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="0"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="0"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="0">Er. Hemant Agrawal
+                                        </a></h4>
+                                    <a class="phone" tabindex="0">Director Operations</a>
+                                    <a class="email" tabindex="0">B.E. Mechanical <br>Mentor Mathematics</a> <br>
+                                    <span class="properties">20 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-active" style="width: 328px;" data-slick-index="2" aria-hidden="false" tabindex="0">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="0"><img loading="lazy" src="./32134_files/Saras Goyal Mam.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="0"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="0"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="0"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="0"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="0">ACS Saras Goyal</a></h4>
+                                    <a class="phone" tabindex="0">Director Academics </a>
+                                    <a class="email" tabindex="0">Company Secretary </a> <br><br>
+                                    <span class="properties">28 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-active" style="width: 328px;" data-slick-index="3" aria-hidden="false" tabindex="0">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="0"><img loading="lazy" src="./32134_files/Lakashya Soni.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="0"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="0"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="0"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="0"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="0">Dr. Lakashya Soni</a></h4>
+                                    <a class="phone" tabindex="0">B.Com, M.Com,
+                                        CA/CS Final
+
+                                    </a>
+                                    <a class="email" tabindex="0">Phd in Commerce <br>
+                                        Specialised in Accounts
+
+
+                                    </a>
+                                    <span class="properties" style="margin-top: 26px;">15 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-active" style="width: 328px;" data-slick-index="4" aria-hidden="false" tabindex="0">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="0"><img loading="lazy" src="./32134_files/Nistha agrwal.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="0"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="0"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="0"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="0"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="0">CS Nistha Agrawal</a></h4>
+                                    <a class="phone" tabindex="0">M.Com, LLM, NET</a>
+                                    <a class="email" tabindex="0">Vocab Master &amp; Legend of Concept
+                                        Youngest CS in India
+
+                                    </a><br>
+                                    <span class="properties">10 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide" style="width: 328px;" data-slick-index="5" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Nia Makhija.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Nia Makhija</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, LLB, LLM
+
+                                    </a>
+                                    <a class="email" tabindex="-1">Wizard of Economics <br>Economics Mata </a> <br>
+                                    <span class="properties">7 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide" style="width: 328px;" data-slick-index="6" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Disha Thakur.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Prof. Disha Thakur</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, MBA,<br>
+                                    </a>
+                                    <a class="email" tabindex="-1">Company Secretary </a><br><br>
+                                    <span class="properties">5 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide" style="width: 328px;" data-slick-index="7" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Goyal.png" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">CA Abhishek Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">B.Com, M.Com, B.Ed, <br>Chartered Accountant
+
+                                        </a><a class="email" tabindex="-1"> Accounting Encyclopedia</a>
+                                    
+                                    <!-- <a   class="email">(Economics Mata) </a>  -->
+                                    <br>
+                                    <span class="properties">16 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide" style="width: 328px;" data-slick-index="8" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Tiwari.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Abhishek Tiwari</a></h4>
+                                    <a class="phone" tabindex="-1">B.Sc, M.Sc.(Statistics)</a>
+                                    <a class="email" tabindex="-1">Juggler of Maths Tricks
+                                    </a><br><br>
+                                    <span class="properties">8 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="9" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Deepak Goyal Sir.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Deepak Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">Founder Director </a>
+                                    <a class="email" tabindex="-1"> A Prominent Entrepreneur &amp;
+                                        <br>Career
+                                        Counsellor</a>
+                                    <br>
+
+
+                                    <span class="properties">30 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="10" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Hemant Agrwal.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Er. Hemant Agrawal
+                                        </a></h4>
+                                    <a class="phone" tabindex="-1">Director Operations</a>
+                                    <a class="email" tabindex="-1">B.E. Mechanical <br>Mentor Mathematics</a> <br>
+                                    <span class="properties">20 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="11" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Saras Goyal Mam.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">ACS Saras Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">Director Academics </a>
+                                    <a class="email" tabindex="-1">Company Secretary </a> <br><br>
+                                    <span class="properties">28 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="12" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Lakashya Soni.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Dr. Lakashya Soni</a></h4>
+                                    <a class="phone" tabindex="-1">B.Com, M.Com,
+                                        CA/CS Final
+
+                                    </a>
+                                    <a class="email" tabindex="-1">Phd in Commerce <br>
+                                        Specialised in Accounts
+
+
+                                    </a>
+                                    <span class="properties" style="margin-top: 26px;">15 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="13" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Nistha agrwal.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">CS Nistha Agrawal</a></h4>
+                                    <a class="phone" tabindex="-1">M.Com, LLM, NET</a>
+                                    <a class="email" tabindex="-1">Vocab Master &amp; Legend of Concept
+                                        Youngest CS in India
+
+                                    </a><br>
+                                    <span class="properties">10 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="14" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Nia Makhija.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Nia Makhija</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, LLB, LLM
+
+                                    </a>
+                                    <a class="email" tabindex="-1">Wizard of Economics <br>Economics Mata </a> <br>
+                                    <span class="properties">7 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="15" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Disha Thakur.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Prof. Disha Thakur</a></h4>
+                                    <a class="phone" tabindex="-1">BBA, MBA,<br>
+                                    </a>
+                                    <a class="email" tabindex="-1">Company Secretary </a><br><br>
+                                    <span class="properties">5 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="16" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Goyal.png" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">CA Abhishek Goyal</a></h4>
+                                    <a class="phone" tabindex="-1">B.Com, M.Com, B.Ed, <br>Chartered Accountant
+
+                                        </a><a class="email" tabindex="-1"> Accounting Encyclopedia</a>
+                                    
+                                    <!-- <a   class="email">(Economics Mata) </a>  -->
+                                    <br>
+                                    <span class="properties">16 Years Experience</span>
+                                </div>
+                            </div>
+                        </div><div class="col-lg-4 col-md-6 col-12 slick-slide slick-cloned" style="width: 328px;" data-slick-index="17" id="" aria-hidden="true" tabindex="-1">
+                            <div class="agent mb-30">
+                                <div class="image img-full">
+                                    <a class="img" tabindex="-1"><img loading="lazy" src="./32134_files/Abhishek Tiwari.jpg" alt="" class="lazy-loaded"></a>
+                                    <div class="social">
+                                        <a class="facebook" tabindex="-1"><i class="fa fa-facebook"></i></a>
+                                        <a class="twitter" tabindex="-1"><i class="fa fa-twitter"></i></a>
+                                        <a class="linkedin" tabindex="-1"><i class="fa fa-linkedin"></i></a>
+                                        <a class="google" tabindex="-1"><i class="fa fa-google-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a tabindex="-1">Abhishek Tiwari</a></h4>
+                                    <a class="phone" tabindex="-1">B.Sc, M.Sc.(Statistics)</a>
+                                    <a class="email" tabindex="-1">Juggler of Maths Tricks
+                                    </a><br><br>
+                                    <span class="properties">8 Years Experience</span>
+                                </div>
+                            </div>
+                        </div></div></div><button type="button" class="slick-next slick-arrow" style="" fdprocessedid="rssaj"><span>&gt;</span></button></div>
+                </div>
+            </div>
+
+            <!--Fun Factor Area Start-->
+            <div class="fun-factor-area">
+                <div class="container-fluid">
+                    <div class="row gap">
+                        <div class="col-lg-12 col-12">
+                            <h3>The best result giving institute for last 30 Years
+                            </h3>
+                        </div>
+
+
+
+
+
+                        <div class="single-fun-factor mb-30">
+                            <h2><span class="counter">1,26,539</span></h2>
+                            <h4>Students So Far </h4>
+                        </div>
+
+
+                        <div class="single-fun-factor mb-30">
+                            <h2><span class="counter">8,902</span> </h2>
+                            <h4>
+                                CA, CS
+                            </h4>
+                        </div>
+
+
+                        <div class="single-fun-factor mb-30">
+                            <h2><span class="counter">886</span> </h2>
+                            <h4>
+                                All India Ranks
+                            </h4>
+                        </div>
+
+
+                        <div class="single-fun-factor mb-30">
+                            <h2><span class="counter">324</span> </h2>
+                            <h4>
+                                Selections in NLU
+                            </h4>
+                        </div>
+
+
+                        <div class="single-fun-factor mb-30">
+                            <h2><span class="counter">417</span> </h2>
+                            <h4>
+                                Selections in IIMs
+                            </h4>
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+            <!--End of Fun Factor Area-->
+
+            <div class="testimonial-area">
+                <div class="container">
+                    <div class="row  ">
+                        <div class="testimonial-slider owl-carousel owl-loaded owl-drag">
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+
+
+                        <div class="owl-stage-outer"><div class="owl-stage" style="transform: translate3d(-10367px, 0px, 0px); transition: 1s; width: 17280px;"><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Nistha_Agrawal.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> I am glad that I choosed career classes in 2014 for my
+                                            journey of being a Company Secretary. Today here I am 10 years down the
+                                            line, successful in the career for 8 years now.
+                                        </p>
+                                        <p class="testimonial-author">Nistha Agrawal</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Samarth_Goyal.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> IIM Indore and also qualified for IIM Rohtak with very
+                                            good marks. Although, I couldn't get admission due to gender bias in IIM
+                                            Indore but got admission in Nirma University Ahmedabad on basis of IIM
+                                            Indore's marks. Thanks to my CC mentors.
+                                        </p>
+                                        <p class="testimonial-author">Samarth Goyal</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Shivam_Pandey.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> I had done cs foundation and executive from institute
+                                            and
+                                            got cleared in single attempt now I am working in listed entity as
+                                            compliance officer.</p>
+                                        <p class="testimonial-author">Shivam Pandey</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Yashwardhan Pancholi.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> Joining Career Classes would be a "no regret" decision
+                                            for students who are really serious about their future, the reason for this
+                                            is that faculties are genuinely serious about all the students. Those who
+                                            want to be a real professional in their lives, Career Classes is highly
+                                            recommended !!</p>
+                                        <p class="testimonial-author">Yashvardhan Pancholi</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+                                <!--Single Testimonial Area Start-->
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Asmi Agrawal 1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> Thanks to career coaching classes, I cracked CS with
+                                            flying colors! Their tailored approach and expert mentors made complex
+                                            concepts easy to grasp, setting me up for success.</p>
+                                        <p class="testimonial-author">Asmi Agrawal</p>
+                                    </div>
+                                </div>
+                                <!--Single Testimonial Area End-->
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+                                <!--Single Testimonial Area Start-->
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Avani Porwal 1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc">Career coaching classes provided an invaluable roadmap
+                                            for my CA journey, offering personalized guidance and resources. They're a
+                                            game-changer for anyone aiming to excel in competitive exams..</p>
+                                        <p class="testimonial-author">Avani Porwal</p>
+                                    </div>
+                                </div>
+                                <!--Single Testimonial Area End-->
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Kartik Naneriya1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> From CLAT to IPMAT, these coaching classes are a
+                                            one-stop destination for aspiring students. Their comprehensive curriculum
+                                            and supportive environment empowered me to ace XI and XII exams
+                                            effortlessly.</p>
+                                        <p class="testimonial-author">Kartik Naneriya</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Nistha_Agrawal.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> I am glad that I choosed career classes in 2014 for my
+                                            journey of being a Company Secretary. Today here I am 10 years down the
+                                            line, successful in the career for 8 years now.
+                                        </p>
+                                        <p class="testimonial-author">Nistha Agrawal</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Samarth_Goyal.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> IIM Indore and also qualified for IIM Rohtak with very
+                                            good marks. Although, I couldn't get admission due to gender bias in IIM
+                                            Indore but got admission in Nirma University Ahmedabad on basis of IIM
+                                            Indore's marks. Thanks to my CC mentors.
+                                        </p>
+                                        <p class="testimonial-author">Samarth Goyal</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item active" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Shivam_Pandey.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> I had done cs foundation and executive from institute
+                                            and
+                                            got cleared in single attempt now I am working in listed entity as
+                                            compliance officer.</p>
+                                        <p class="testimonial-author">Shivam Pandey</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Yashwardhan Pancholi.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> Joining Career Classes would be a "no regret" decision
+                                            for students who are really serious about their future, the reason for this
+                                            is that faculties are genuinely serious about all the students. Those who
+                                            want to be a real professional in their lives, Career Classes is highly
+                                            recommended !!</p>
+                                        <p class="testimonial-author">Yashvardhan Pancholi</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+                                <!--Single Testimonial Area Start-->
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Asmi Agrawal 1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> Thanks to career coaching classes, I cracked CS with
+                                            flying colors! Their tailored approach and expert mentors made complex
+                                            concepts easy to grasp, setting me up for success.</p>
+                                        <p class="testimonial-author">Asmi Agrawal</p>
+                                    </div>
+                                </div>
+                                <!--Single Testimonial Area End-->
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+                                <!--Single Testimonial Area Start-->
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Avani Porwal 1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc">Career coaching classes provided an invaluable roadmap
+                                            for my CA journey, offering personalized guidance and resources. They're a
+                                            game-changer for anyone aiming to excel in competitive exams..</p>
+                                        <p class="testimonial-author">Avani Porwal</p>
+                                    </div>
+                                </div>
+                                <!--Single Testimonial Area End-->
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Kartik Naneriya1.1.jpg" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> From CLAT to IPMAT, these coaching classes are a
+                                            one-stop destination for aspiring students. Their comprehensive curriculum
+                                            and supportive environment empowered me to ace XI and XII exams
+                                            effortlessly.</p>
+                                        <p class="testimonial-author">Kartik Naneriya</p>
+                                    </div>
+                                </div>
+
+                            </div></div><div class="owl-item cloned" style="width: 1151.99px;"><div class="col-12">
+
+                                <div class="single-testimonial-area">
+                                    <div class="testimonial-image">
+                                        <img loading="lazy" src="./32134_files/Nistha_Agrawal.png" alt="" class="lazy-loaded">
+                                    </div>
+                                    <div class="testimonial-content">
+                                        <p class="author-desc"> I am glad that I choosed career classes in 2014 for my
+                                            journey of being a Company Secretary. Today here I am 10 years down the
+                                            line, successful in the career for 8 years now.
+                                        </p>
+                                        <p class="testimonial-author">Nistha Agrawal</p>
+                                    </div>
+                                </div>
+
+                            </div></div></div></div><div class="owl-nav disabled"><button type="button" role="presentation" class="owl-prev"><span class="fs1" data-icon="4"></span></button><button type="button" role="presentation" class="owl-next"><span class="fs1" data-icon="5"></span></button></div><div class="owl-dots"><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button></div></div>
+                    </div>
+                </div>
+            </div>
+            <!--Testimonial Area End-->
+
+            <!-- callback area -->
+            <section>
+                <div class="containerFull">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="leftContactHome">
+                                <h4 class="sub_heading fontWeight700">Request a Call Back</h4>
+                                <ul class="mt-2">
+                                    <li><a href="tel:+91  9926181234, 9425315779"><i class="fa fa-phone"></i> +91
+                                            9926181234, 9425315779 </a>
+                                    </li>
+                                    <li><a href="mailto: info@careerclassesindore.com"><i class="fa fa-envelope"></i>
+                                             info@careerclassesindore.com</a></li>
+                                </ul>
+                                <div class="imageContact">
+                                    <picture>
+                                        <img loading="lazy" src="./32134_files/contact-3.png" alt="">
+
+                                    </picture>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="rightContactHome">
+                                <h4 class="sub_heading fontWeight700">Join Us Today</h4>
+                                <p class="mt-3">Empowering Minds, Inspiring Futures</p>
+                                <div>
+                                    <form method="post" action="https://careerclassesindore.com/bottom.php" id="modal-form" onsubmit="disableButton(this.querySelector(&#39;button[type=submit]&#39;));">
+                                        <div class="formHome">
+                                            <div class="formItemHome">
+                                                <label for="name">Your Name*</label>
+                                                <input type="text" name="name" id="name" placeholder="Enter your name" minlength="3" required="" fdprocessedid="w6xuk8">
+                                                <div class="invalid-feedback">Please provide a valid name (minimum 3
+                                                    characters).</div>
+                                            </div>
+                                            <div class="formItemHome">
+                                                <label for="phone">Phone Number*</label>
+                                                <input type="tel" name="phone" id="phone" placeholder="Enter your phone" pattern="[0-9]{10}" required="" fdprocessedid="bfefj8">
+                                                <div class="invalid-feedback">Please provide a valid phone number (10
+                                                    digits only).</div>
+                                            </div>
+                                            <div class="formItemHome">
+                                                <label for="email">Your Email Address*</label>
+                                                <input type="email" name="email" id="email" placeholder="Enter your email address" required="" fdprocessedid="2vyxae">
+                                                <div class="invalid-feedback">Please provide a valid email address.
+                                                </div>
+                                            </div>
+                                            <div class="formItemHome">
+                                                <label for="city">Your City*</label>
+                                                <input type="text" name="city" id="city" placeholder="Enter your city" minlength="3" required="" fdprocessedid="sknjyb">
+                                                <div class="invalid-feedback">Please provide a valid city name (minimum
+                                                    3 characters).</div>
+                                            </div>
+                                            <div class="formItemHome">
+                                                <label for="course">Courses*</label>
+                                                <select name="course" id="course" required="" fdprocessedid="gjntwo">
+                                                    <option value="">Select course</option>
+                                                    <option value="CA">CA</option>
+                                                    <option value="CS">CS</option>
+                                                    <option value="CLAT">CLAT</option>
+                                                    <option value="IPMAT">IPMAT</option>
+                                                    <option value="CUET">CUET</option>
+                                                    <option value="XI Commerce">XI Commerce</option>
+                                                    <option value="XII Commerce">XII Commerce</option>
+                                                </select>
+                                                <div class="invalid-feedback">Please select a course.</div>
+                                            </div>
+
+                                            <div class="formItemHome mb-0 mt-4">
+                                                <button class="btnTheme" type="submit" name="submit" id="submitButton" fdprocessedid="9rvdmb">Submit</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--call back area end-->
+            <footer>
+
+                <div class="footer-widget-area">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-lg-3 col-md-6">
+                                <div class="single-footer-widget footer-logo">
+                                    <div class="footer-logo">
+                                        <a href="https://careerclassesindore.com/index.html"><img src="./32134_files/CC_Logo_white.png" style=" width: 200px;"></a>
+                                    </div>
+                                    <p>Career Classes was established in 1994 with an aim to fulfill the lacuna in
+                                        appropriate coaching for Chartered Accountancy(CA) and Company Secretary(CS)
+                                        courses in Central India.</p>
+                                    <div class="contact-social">
+                                        <!-- <h3><strong>Also Can Find Us</strong></h3> -->
+                                        <ul>
+                                            <li><a target="_blank" href="https://www.facebook.com/careerclassesindore?mibextid=ZbWKwL"><i class="zmdi zmdi-facebook"></i></a></li>
+                                            <!-- <li><a  ><i class="zmdi zmdi-twitter"></i></a></li> -->
+                                            <li><a target="_blank" href="https://www.youtube.com/channel/UC4u990bHVZVVhD0VhaWGcYg"><i class="zmdi zmdi-youtube"></i></a></li>
+                                            <li><a target="_blank" href="https://www.instagram.com/careerclassesindore?igsh=ZGo5ZGRhZzIyNHAz"><i class="zmdi zmdi-instagram"></i></a></li>
+                                            <li><a target="_blank" href="https://play.google.com/store/apps/details?id=com.classiolabs.careerclasses"><i class="zmdi zmdi-google-play"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="single-footer-widget footer-course">
+                                    <h3>Courses</h3>
+                                    <ul class="footer-list">
+                                        <li><a href="https://careerclassesindore.com/CA.html">CA</a></li>
+                                        <li><a href="https://careerclassesindore.com/cs.html">CS</a></li>
+                                        <li><a href="https://careerclassesindore.com/clat.html">CLAT</a></li>
+                                        <li><a href="https://careerclassesindore.com/IPMAT.html"> IPMAT</a></li>
+                                        <li><a href="https://careerclassesindore.com/cuet.html">CUET</a></li>
+                                        <li><a href="https://careerclassesindore.com/XI.html">XI Commerce</a></li>
+                                        <li><a href="https://careerclassesindore.com/XII.html">XII Commerce</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="single-footer-widget  userful-link">
+                                    <h3>Useful Links</h3>
+                                    <ul class="footer-list">
+                                        <li><a href="https://careerclassesindore.com/about.html">About Us</a></li>
+
+                                        <li><a href="https://careerclassesindore.com/results.html">Results</a></li>
+                                        <li><a href="https://careerclassesindore.com/career.html">Career</a></li>
+                                        <li><a href="https://careerclassesindore.com/gallery.html">Gallery</a></li>
+                                        
+                                        <li><a href="https://careerclassesindore.com/contact.html">Contact </a></li>
+                                        <li><a href="https://careerclassesindore.com/privacy-policy.html">Privacy Policy </a></li>
+                                        <li><a href="https://careerclassesindore.com/terms-conditions.html">Terms &amp; Conditions </a></li>
+                                        <li><a href="https://careerclassesindore.com/refund-policy.html">Refund Policy </a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="single-footer-widget footer-address">
+                                    <h3>GET IN TOUCH</h3>
+                                    <a href="tel:555-555-1212"><i class="fa fa-phone"></i> 9926181234, 9425315779 <br>
+                                        <span class="time-span">Mon-Sat 9.00 AM to 9.00 PM</span> </a>
+                                    <span><i class="fa fa-envelope"></i> info@careerclassesindore.com</span>
+                                    <!-- <span><i class="fa fa-globe"></i>www.educat.com</span> -->
+                                    <span><i class="fa fa-map-marker"></i>
+                                        1/5, South Tukoganj , Near Jaal <br>
+                                        <span class="colony">Sabhagrah , Nath Mandir Road,</span> <br>
+                                        <span class="city">Indore (M.P.) 452001</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row" style="text-align: center;">
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-12">
+                                <i class="fa fa-copyright"></i> 2024  <a href="https://careerclassesindore.com/" style="color: white;">Career Classes Indore</a>. All rights reserved.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End of Footer Widget Area-->
+
+                <!--End of Footer Area-->
+            </footer>
+            <!-- <div class="footerBottomFrom">
+                <div class="container-fluid">
+                    <div class="row center">
+                        <div class="col-lg-12 d-none d-sm-block">
+                            <div class="tooltip-container">
+                                <span class="tooltiptext">
+                                    <form method="post" action="bottom.php" id="footer-form" novalidate>
+                                        <div class="bottomFormMain">
+                                            <div class="itemBottomFooter">
+                                                <input type="text" name="name" class="textInput valid"
+                                                    placeholder="Enter your name" minlength="3" required
+                                                    aria-invalid="false">
+                                                <label id="name-error" class="error" for="name"
+                                                    style="display: none;"></label>
+                                            </div>
+                                            <div class="itemBottomFooter">
+                                                <input type="text" name="phone" class="textInput valid"
+                                                    placeholder="Enter your phone" required pattern="\d{10}"
+                                                    maxlength="11" aria-invalid="false">
+                                                <label id="phone-error" class="error" for="phone"
+                                                    style="display: none;"></label>
+                                            </div>
+                                            <div class="itemBottomFooter">
+                                                <input type="email" name="email" class="textInput valid"
+                                                    placeholder="Enter your email" required aria-invalid="false">
+                                                <label id="email-error" class="error" for="email"
+                                                    style="display: none;"></label>
+                                            </div>
+                                            <div class="itemBottomFooter">
+                                                <input type="text" name="city" class="textInput valid"
+                                                    placeholder="Enter your city" minlength="3" required
+                                                    aria-invalid="false">
+                                                <label id="city-error" class="error" for="city"
+                                                    style="display: none;"></label>
+                                            </div>
+                                            <div class="itemBottomFooter">
+                                                <select name="course" class="textInput valid" required
+                                                    aria-invalid="false">
+                                                    <option value="">Select course</option>
+                                                    <option value="CA">CA</option>
+                                                    <option value="CS">CS</option>
+                                                    <option value="CLAT">CLAT</option>
+                                                    <option value="IPMAT">IPMAT</option>
+                                                    <option value="CUET">CUET</option>
+                                                    <option value="XI Commerce">XI Commerce</option>
+                                                    <option value="XII Commerce">XII Commerce</option>
+                                                </select>
+                                                <label id="course-error" class="error" for="course"
+                                                    style="display: none;"></label>
+                                            </div>
+                                            <div class="bottomFormBtn">
+                                                <button class="btnFormSubmit callBackBtn" type="submit">Submit</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+        <!--End of Bg White-->
+    </div>
+    <!--End of Main Wrapper Area-->
+
+
+
+    <!-- jquery
+		============================================ -->
+    <script src="./32134_files/modernizr-3.6.0.min.js.download"></script>
+    <script src="./32134_files/jquery-3.6.0.min(1).js.download"></script>
+    <script src="./32134_files/jquery-migrate-3.3.2.min.js.download"></script>
+
+    <!-- popper JS
+		============================================ -->
+    <script src="./32134_files/popper.min(2).js.download"></script>
+
+    <!-- bootstrap JS
+		============================================ -->
+    <script src="./32134_files/bootstrap.min(1).js.download"></script>
+
+    <!-- AJax Mail JS
+		============================================ -->
+    <script src="./32134_files/ajax-mail.js.download"></script>
+
+    <!-- plugins JS
+		============================================ -->
+    <script src="./32134_files/plugins.js.download"></script>
+
+    <!-- main JS
+		============================================ -->
+    <script src="./32134_files/main.js.download"></script><a id="scrollUp" href="https://careerclassesindore.com/about.html#top" style="display: none; position: fixed; z-index: 2147483647;"><i class="fa fa-angle-up"></i></a>
+
+
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
